@@ -1,0 +1,12 @@
+---
+title: Rally
+---
+
+# Rally
+
+Events, RSVPs and reminders for Discord servers.
+
+- [Privacy Policy](privacy)
+- [Terms of Service](terms)
+- [Add Rally to your server](https://discord.com/oauth2/authorize?client_id=1579981479738474518)
+- [Support server](https://discord.gg/57mvCd2AMS)
