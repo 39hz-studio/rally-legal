@@ -13,4 +13,4 @@ Events, RSVPs and reminders for Discord servers.
 
 ---
 
-rally is made by [39 Hz Studio](https://github.com/39hz-studio).
+rally is made by [Hearth](https://github.com/hearth-studio).
